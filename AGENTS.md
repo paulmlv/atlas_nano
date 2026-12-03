@@ -16,7 +16,7 @@ cargo test --locked
 Markdown is wrapped at 100 characters by [Prettier](.prettierrc.json), checked in CI:
 
 ```sh
-npx prettier@3.9.9 --write $(git ls-files '*.md')
+npx prettier@3.10.2 --write $(git ls-files '*.md')
 ```
 
 The prompts in [prompts/](prompts/) are left as written, since they are sent to the model as is.
